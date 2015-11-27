@@ -1,2 +1,3 @@
+- [Frequently Asked Questions](https://github.com/Synzvato/decentraleyes/wiki/Frequently-Asked-Questions)
 - [Media Coverage](https://github.com/Synzvato/decentraleyes/wiki/Media-Coverage)
 - [Privacy Policy](https://github.com/Synzvato/decentraleyes/wiki/Privacy-Policy)
