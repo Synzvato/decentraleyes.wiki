@@ -13,3 +13,7 @@ Absolutely. Requests to content delivery networks contain a "Referer" HTTP heade
 ##### My browser caches downloaded CDN libraries, doesn't that protect my privacy?
 
 Sadly, no. Even if the file in question is stored inside your cache, your browser will still contact the delivery network to see if the resource has been modified. Decentraleyes solves this issue.
+
+##### What does it do to protect me when it has no choice but to allow a request?
+
+If a resource cannot be fetched locally and Decentraleyes is instructed to allow requests for any missing resources (default behaviour), it will at least clear out the request's "Referer" HTTP header before sending it off to the Content Delivery Network in question.
