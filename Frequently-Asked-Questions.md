@@ -1,6 +1,6 @@
 ##### Where can I see how it impacts my network activity?
 
-There's a [testing tool](http://formble.nl/test-decentraleyes), but you can also use Firefox's built-in network monitor to view all requests made in the course of loading a page. Lastly, by default, Decentraleyes marks locally fetched resources by prepending comments to them.
+There's a [testing tool](https://formble.nl/test-decentraleyes), but you can also use Firefox's built-in network monitor to view all requests made in the course of loading a page. Lastly, by default, Decentraleyes marks locally fetched resources by prepending comments to them.
 
 ##### Why doesn't it deliver resources from CDNs I block using a different add-on?
 
