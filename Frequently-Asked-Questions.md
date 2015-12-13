@@ -1,4 +1,4 @@
-##### Where can I see how it impacts my network activity?
+##### Where can I see in what way it impacts network activity?
 
 There's a [testing tool](https://decentraleyes.org/test), but you can also use Firefox's built-in network monitor to view all requests made in the course of loading a page. Lastly, by default, Decentraleyes marks locally fetched resources by prepending comments to them.
 
