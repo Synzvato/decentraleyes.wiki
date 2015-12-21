@@ -18,6 +18,6 @@ Sadly, no. Even if the file in question is stored inside your cache, your browse
 
 If a resource cannot be fetched locally and Decentraleyes is instructed to allow requests for any missing resources (default behaviour), it will at least clear out the request's "Referer" HTTP header before sending it off to the Content Delivery Network in question.
 
-##### Will it work well in combination with my other privacy enhancing add-ons?
+##### Will it work well in combination with other privacy enhancing add-ons?
 
 Decentraleyes was designed to complement all sorts of other privacy enhancements including, but surely not limited to: BetterPrivacy, HTTPS Everywhere, NoScript Security Suite, Privacy Badger, RequestPolicy, Self-Destructing Cookies, and uBlock Origin.
