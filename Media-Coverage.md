@@ -6,6 +6,10 @@
 
 - [Decentraleyes – Bloquer les appels aux CDN sans casser les sites web](https://korben.info/decentraleyes-bloquer-appels-aux-cdn-casser-sites-web.html)
 
+**NullPointerException (French / Français)**
+
+- [Extensions Firefox pour protéger sa vie privée](https://blog.imirhil.fr/2015/12/08/extensions-vie-privee.html)
+
 **Psy-Q's Braindump**
 
 - [Decentraleyes: An additional defense against large companies analyzing you](https://psyq123.wordpress.com/2015/11/24/decentraleyes-an-additional-defense-against-large-companies-analyzing-you)
