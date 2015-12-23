@@ -1,6 +1,6 @@
 ##### Where can I see its status, or in what way it impacts network activity?
 
-There's a [testing tool](https://decentraleyes.org/test), but you can also use Firefox's built-in network monitor to view all requests made in the course of loading a page. Lastly, by default, Decentraleyes marks locally fetched resources by prepending comments to them.
+You can use this [testing utility](https://decentraleyes.org/test) to see if it works, Firefox's built-in network monitor (```CTRL```+```SHIFT```+```Q```) to see what's leaving the device, and the debugger (```CTRL```+```SHIFT```+```S```) to find and open injected resources. By default, locally delivered files are marked with a comment.
 
 ##### Why doesn't it deliver resources from CDNs I block using a different add-on?
 
