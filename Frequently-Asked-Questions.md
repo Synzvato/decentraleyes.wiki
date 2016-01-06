@@ -4,7 +4,9 @@ You can use this [Testing Utility](https://decentraleyes.org/test), Firefox's bu
 
 ##### Why doesn't it deliver resources from CDNs I block using a different add-on?
 
-Once a different add-on cancels a request, there's nothing left for Decentraleyes to intercept. You can solve this by white-listing the domains in question, and making Decentraleyes block requests for missing resources. This will all block traffic to supported CDNs.
+Once a different add-on cancels a request, there's nothing left for Decentraleyes to intercept. You can solve this by whitelisting the domains in question, and making Decentraleyes block requests for missing resources. This will all block traffic to supported CDNs.
+
+Be sure to allow requests to ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com```.
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
