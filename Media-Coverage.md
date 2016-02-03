@@ -13,3 +13,7 @@
 **Psy-Q's Braindump**
 
 - [Decentraleyes: An additional defense against large companies analyzing you](https://psyq123.wordpress.com/2015/11/24/decentraleyes-an-additional-defense-against-large-companies-analyzing-you)
+
+**Collin M. Barrett**
+
+- [Decentraleyes: Block CDN Tracking](https://collinmbarrett.com/decentraleyes-block-cdn-tracking/)
