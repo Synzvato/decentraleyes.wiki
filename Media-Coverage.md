@@ -2,6 +2,10 @@
 
 ***
 
+**Mozilla Add-ons Blog**
+
+- [February 2016 Featured Add-ons](https://blog.mozilla.org/addons/2016/02/04/february-2016-featured-add-ons)
+
 **Collin M. Barrett**
 
 - [Decentraleyes: Block CDN Tracking](https://collinmbarrett.com/decentraleyes-block-cdn-tracking)
