@@ -10,6 +10,10 @@
 
 - [Decentraleyes: Block CDN Tracking](https://collinmbarrett.com/decentraleyes-block-cdn-tracking)
 
+**GIGAZINE (Japanese / 日本語)**
+
+- [CDNの共通ライブラリファイルをローカルに保存してセキュリティ＆閲覧速度を高めるFirefoxアドオン「Decentraleyes」](http://gigazine.net/news/20160202-decentraleyes)
+
 **The Next Web**
 
 - [Take privacy one step further and use this extension to block content delivery networks](http://thenextweb.com/insider/2016/02/01/take-privacy-one-step-further-and-use-this-extension-to-block-content-delivery-networks)
