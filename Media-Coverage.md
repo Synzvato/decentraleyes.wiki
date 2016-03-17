@@ -2,6 +2,14 @@
 
 ***
 
+**PrivacyTools.io**
+
+- [Excellent Firefox Privacy Addons](https://www.privacytools.io/#addons)
+
+**PRISM Break (Multilingual)**
+
+- [Free Recommendations - Web Browser Addons](https://prism-break.org/en/all/#web-browser-addons)
+
 **Mozilla Add-ons Blog**
 
 - [February 2016 Featured Add-ons](https://blog.mozilla.org/addons/2016/02/04/february-2016-featured-add-ons)
