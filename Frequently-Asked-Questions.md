@@ -8,6 +8,38 @@ Once a different add-on cancels a request, there's nothing left for Decentraleye
 
 Be sure to whitelist ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com```.
 
+If you're using uMatrix, Edit in and Commit these lines to My rules in the Dashboard:
+
+```
+* ajax.aspnetcdn.com * allow
+* ajax.googleapis.com * allow
+* ajax.microsoft.com * allow
+* cdn.jsdelivr.net * allow
+* cdnjs.cloudflare.com * allow
+* code.jquery.com * allow
+* lib.sinaapp.com * allow
+* libs.baidu.com * allow
+* upcdn.b0.upaiyun.com * allow
+* yandex.st * allow
+```
+
+If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but if you enable Advanced mode you might have a rule to block all or some third-party resources by default.  In this case you can use the same rules as for uMatrix above.  If you prefer, you can also change `allow` to `noop` to let normal uBlock<sub>0</sub> filtering take place:
+
+```
+* ajax.aspnetcdn.com * noop
+* ajax.googleapis.com * noop
+* ajax.microsoft.com * noop
+* cdn.jsdelivr.net * noop
+* cdnjs.cloudflare.com * noop
+* code.jquery.com * noop
+* lib.sinaapp.com * noop
+* libs.baidu.com * noop
+* upcdn.b0.upaiyun.com * noop
+* yandex.st * noop
+```
+
+This way, you can continue blocking other third-party resources while allowing Decentraleyes resources *unless* some filterlist has a reason to block the resource, for whatever reason.
+
 ##### Can CDNs track me even though they do not place tracking cookies?
 
 Absolutely. Requests to content delivery networks contain a "Referer" HTTP header (originally a misspelling of referrer) that reveals what page you're visiting. Techniques like IP address tracking and [browser fingerprinting](https://panopticlick.eff.org/browser-uniqueness.pdf) can then be used to determine your identity.
