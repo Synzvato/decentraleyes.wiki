@@ -11,19 +11,21 @@ Be sure to whitelist ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```aja
 If you're using uMatrix, Edit in and Commit these lines to My rules in the Dashboard:
 
 ```
-* ajax.aspnetcdn.com * allow
-* ajax.googleapis.com * allow
-* ajax.microsoft.com * allow
-* cdn.jsdelivr.net * allow
-* cdnjs.cloudflare.com * allow
-* code.jquery.com * allow
-* lib.sinaapp.com * allow
-* libs.baidu.com * allow
-* upcdn.b0.upaiyun.com * allow
-* yandex.st * allow
+* ajax.aspnetcdn.com script allow
+* ajax.googleapis.com script allow
+* ajax.microsoft.com script allow
+* cdn.jsdelivr.net script allow
+* cdnjs.cloudflare.com script allow
+* code.jquery.com script allow
+* lib.sinaapp.com script allow
+* libs.baidu.com script allow
+* upcdn.b0.upaiyun.com script allow
+* yandex.st script allow
 ```
 
-If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but if you enable Advanced mode you might have a rule to block all or some third-party resources by default.  In this case you can use the same rules as for uMatrix above.  If you prefer, you can also change `allow` to `noop` to let normal uBlock<sub>0</sub> filtering take place:
+*Note:* Decentraleyes currently only bundles scripts, and if you want other resources to load you need to change `script` in the above rules to `*` and disable *"Block requests for missing resources"* in the Decentraleyes preferences.  This will however result in network requests to these CDNs.
+
+If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but if you enable Advanced mode you might have a rule to block third-party scripts by default.  Unlike with uMatrix we can't whitelist only scripts for individual hosts, but you can still control whether other resources are loaded with *"Block requests for missing resources"* in the Decentraleyes preferences.  We also have the ability to let normal filtering take place as opposed to completely whitelisting everything from these domains:
 
 ```
 * ajax.aspnetcdn.com * noop
@@ -38,7 +40,7 @@ If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but i
 * yandex.st * noop
 ```
 
-This way, you can continue blocking other third-party resources while allowing Decentraleyes resources *unless* some filterlist has a reason to block the resource, for whatever reason.
+With these rules, uBlock<sub>0</sub> in Advanced mode will behave as in "normal" mode for these particular CDNs, which is usually what you want, but if you prefer you can change `noop` above to `allow` to ensure nothing from Decentraleyes is blocked.
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
