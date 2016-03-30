@@ -1,3 +1,11 @@
+### March 2016
+
+***
+
+**Softpedia News**
+
+- [Decentraleyes Firefox Add-On Speeds Up Page Loads by Emulating CDNs Locally](http://news.softpedia.com/news/decentraleyes-firefox-add-on-speeds-up-page-loads-by-emulating-cdns-locally-502361.shtml)
+
 ### February 2016
 
 ***
