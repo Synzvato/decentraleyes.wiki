@@ -1,3 +1,11 @@
+### April 2016
+
+***
+
+**Apprcn (Simplified Chinese / 中文 简体)**
+
+- [Decentraleyes – 使用本地 CDN 库文件加快网页加载速度[Firefox 扩展]](http://www.apprcn.com/decentraleyes.html)
+
 ### March 2016
 
 ***
