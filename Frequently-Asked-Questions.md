@@ -6,7 +6,7 @@ You can use this [testing utility](https://decentraleyes.org/test), Firefox's bu
 
 Once a different add-on cancels a request, there's nothing left for Decentraleyes to intercept. You can solve this by whitelisting the domains in question, and making Decentraleyes block requests for missing resources. This will all block traffic to supported CDNs.
 
-Be sure to whitelist ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com```.
+Be sure to whitelist ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com```.
 
 If you're using uMatrix, Edit in and Commit these lines to My rules in the Dashboard:
 
@@ -21,6 +21,7 @@ If you're using uMatrix, Edit in and Commit these lines to My rules in the Dashb
 * libs.baidu.com script allow
 * upcdn.b0.upaiyun.com script allow
 * yandex.st script allow
+* yastatic.net script allow
 ```
 
 *Note:* Decentraleyes currently only bundles scripts, and if you want other resources to load you need to change `script` in the above rules to `*` and disable *"Block requests for missing resources"* in the Decentraleyes preferences.  This will however result in network requests to these CDNs.
@@ -38,6 +39,7 @@ If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but i
 * libs.baidu.com * noop
 * upcdn.b0.upaiyun.com * noop
 * yandex.st * noop
+* yastatic.net * noop
 ```
 
 With these rules, uBlock<sub>0</sub> in Advanced mode will behave as in "normal" mode for these particular CDNs, which is usually what you want, but if you prefer you can change `noop` above to `allow` to ensure nothing from Decentraleyes is blocked.
