@@ -1,3 +1,15 @@
+### May 2016
+
+***
+
+**Allan Aguilar (Spanish / Español)**
+
+- [PRISM Break # 2](https://allanaguilar.org/2016/05/16/prismbreak2/)
+
+**W Internecie (Polish / Polski)**
+
+- [Decentraleyes – nowa wtyczka na nowe metody śledzenia](http://winternecie.info/2016/05/decentraleyes-nowa-wtyczka-na-nowe-metody-sledzenia/)
+
 ### April 2016
 
 ***
