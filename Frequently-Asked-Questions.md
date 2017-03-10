@@ -64,7 +64,7 @@ What this means, is that it's safe to disable HTTPS Everywhere _for any supporte
 
 ![HTTPS Everywhere Fix](https://decentraleyes.org/d9d7515eb/https-everywhere-fix.png)
 
-> _Simply untick the CDN in question, from the conflicting website, to disable it globally._
+> _Simply **un**tick the CDN in question, from the conflicting website, to disable it globally._
 
 ##### Will it work well in combination with other privacy enhancing add-ons?
 
