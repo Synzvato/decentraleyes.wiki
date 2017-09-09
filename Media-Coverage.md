@@ -14,6 +14,14 @@
 
 - [Decentraleyes - 讓瀏覽器使用電腦端 CDN 資源，加快網頁顯示速度及避免追蹤](https://kreen.org/2311/decentraleyes-loads-cdn-resources-locally)
 
+### December 2016
+
+***
+
+**BestVPN Privacy News**
+
+[Decentraleyes Review – a Firefox privacy add-on](https://www.bestvpn.com/privacy-news/decentraleyes-review/)
+
 ### May 2016
 
 ***
