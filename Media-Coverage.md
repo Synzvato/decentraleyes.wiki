@@ -1,3 +1,19 @@
+### August 2017
+
+***
+
+**gHacks Technology News**
+
+- [Firefox 57: Decentraleyes add-on is compatible now](https://www.ghacks.net/2017/08/29/firefox-57-decentraleyes-add-on-is-compatible-now/)
+
+### March 2017
+
+***
+
+**Kreen (Traditional Chinese / 正體中文 繁體)**
+
+- [Decentraleyes - 讓瀏覽器使用電腦端 CDN 資源，加快網頁顯示速度及避免追蹤](https://kreen.org/2311/decentraleyes-loads-cdn-resources-locally)
+
 ### May 2016
 
 ***
