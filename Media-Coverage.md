@@ -50,6 +50,10 @@
 
 - [Decentraleyes Firefox Add-On Speeds Up Page Loads by Emulating CDNs Locally](http://news.softpedia.com/news/decentraleyes-firefox-add-on-speeds-up-page-loads-by-emulating-cdns-locally-502361.shtml)
 
+**Bitcoinist**
+
+- [Decentraleyes Addon Fixes Browser Privacy, Circumvents CDNs](https://bitcoinist.com/decentraleyes-addon-fixes-browser-privacy-circumvents-cdns/)
+
 ### February 2016
 
 ***
