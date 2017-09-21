@@ -4,4 +4,4 @@ There are a couple of reasons why web developers are tempted to do this. It lowe
 
 The fact that these companies are now deeply woven into the fabric of the web, and that cutting them off actually breaks a significant percentage of all websites, caused this add-on to be created. It comes bundled with a fair amount of commonly used files, and serves them locally whenever a site tries to fetch them from a delivery network. This saves bandwidth, and protects your privacy.
 
-Decentraleyes complements regular content blockers (e.g. uBlock Origin, or ABP).
+Decentraleyes complements regular content blockers (e.g. uBlock Origin, or Adblock Plus).
