@@ -54,7 +54,7 @@ Sadly, no. Even if the file in question is stored inside of your cache, your bro
 
 ##### What does it do to protect me when it has no choice but to allow a request?
 
-If a resource cannot be fetched locally and Decentraleyes is instructed to allow requests for any missing resources (default behaviour), it will at least clear out the request's "Referer" HTTP header before sending it off to the Content Delivery Network in question.
+Even if a resource is not locally available, Decentraleyes offers improved protection by stripping optional headers from intercepted CDN-requests. This keeps specific data, such as what page you are on, from reaching delivery networks. Whitelisting a domain does not affect this measure.
 
 ##### Why am I receiving HTTPS Everywhere-related warnings on Chrome or Chromium?
 
