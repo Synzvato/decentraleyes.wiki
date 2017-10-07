@@ -50,7 +50,7 @@ Absolutely. Requests to Content Delivery Networks contain the "Referer" HTTP hea
 
 ##### My browser caches downloaded CDN libraries, doesn't that protect my privacy?
 
-Sadly, no. Even if the file in question is stored inside your cache, your browser might still contact the referenced Content Delivery Network to check if the resource has been modified.
+Sadly, no. Even if the file in question is stored inside of your cache, your browser might still contact the referenced Content Delivery Network to check if the resource has been modified.
 
 ##### What does it do to protect me when it has no choice but to allow a request?
 
