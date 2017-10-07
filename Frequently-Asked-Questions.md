@@ -6,43 +6,31 @@ You can use this [testing utility](https://decentraleyes.org/test), Firefox's bu
 
 Most content blockers do not block delivery networks by default, as doing so breaks pages. This extension works out of the box, unless it's asked to operate under strict blocking rules. Any policies set by other extensions are respected. As such, blocked resources will not be served locally.
 
-Be sure to whitelist ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com```.
+###### For uMatrix or uBlock Origin (non-Easy mode) users
 
-If you're using uMatrix, Edit in and Commit these lines to My rules in the Dashboard:
-
-```
-* ajax.aspnetcdn.com script allow
-* ajax.googleapis.com script allow
-* ajax.microsoft.com script allow
-* cdn.jsdelivr.net script allow
-* cdnjs.cloudflare.com script allow
-* code.jquery.com script allow
-* lib.sinaapp.com script allow
-* libs.baidu.com script allow
-* upcdn.b0.upaiyun.com script allow
-* yandex.st script allow
-* yastatic.net script allow
-```
-
-*Note:* Decentraleyes currently only bundles scripts, and if you want other resources to load you need to change `script` in the above rules to `*` and disable *"Block requests for missing resources"* in the Decentraleyes preferences.  This will however result in network requests to these CDNs.
-
-If you use uBlock<sub>0</sub> it shouldn't normally block these resources, but if you enable Advanced mode you might have a rule to block third-party scripts by default.  Unlike with uMatrix we can't whitelist only scripts for individual hosts, but you can still control whether other resources are loaded with *"Block requests for missing resources"* in the Decentraleyes preferences.  We also have the ability to let normal filtering take place as opposed to completely whitelisting everything from these domains:
+Open up the extension dashboard and navigate to the ```My rules``` page. Click ```Edit``` under the temporary rules section, and paste the list of rules below into the text area. Save the changes, and then click ```Commit``` to make them permanent. Any supported requests will now be delegated.
 
 ```
-* ajax.aspnetcdn.com * noop
 * ajax.googleapis.com * noop
+* ajax.aspnetcdn.com * noop
 * ajax.microsoft.com * noop
-* cdn.jsdelivr.net * noop
 * cdnjs.cloudflare.com * noop
 * code.jquery.com * noop
-* lib.sinaapp.com * noop
-* libs.baidu.com * noop
-* upcdn.b0.upaiyun.com * noop
-* yandex.st * noop
+* cdn.jsdelivr.net * noop
 * yastatic.net * noop
+* yandex.st * noop
+* libs.baidu.com * noop
+* lib.sinaapp.com * noop
+* upcdn.b0.upaiyun.com * noop
 ```
 
-With these rules, uBlock<sub>0</sub> in Advanced mode will behave as in "normal" mode for these particular CDNs, which is usually what you want, but if you prefer you can change `noop` above to `allow` to ensure nothing from Decentraleyes is blocked.
+> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve your strict CDN-blocking policies.
+
+###### For users of other types of (strictly configured) content blockers
+
+Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
+
+> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve your strict CDN-blocking policies.
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
