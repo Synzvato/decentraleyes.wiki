@@ -46,7 +46,7 @@ With these rules, uBlock<sub>0</sub> in Advanced mode will behave as in "normal"
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
-Absolutely. Requests to Content Delivery Networks contain the "Referer" HTTP header (originally a misspelling of referrer) that reveals what page you're visiting. Techniques like IP address tracking and [browser fingerprinting](https://panopticlick.eff.org/browser-uniqueness.pdf) can in then used to associate the aggregated data with your identity.
+Absolutely. Requests to Content Delivery Networks contain the "Referer" HTTP header (originally a misspelling of referrer) that reveals what page you're visiting. Techniques like IP address tracking and [browser fingerprinting](https://panopticlick.eff.org/browser-uniqueness.pdf) can then be used to associate the aggregated data with your identity.
 
 ##### My browser caches downloaded CDN libraries, doesn't that protect my privacy?
 
