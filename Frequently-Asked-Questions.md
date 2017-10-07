@@ -1,6 +1,6 @@
 ##### Where can I see its status, or in what way it impacts network activity?
 
-You can use the testing utility to ensure that the extension is working as intended. Contextual information on local injections can be found inside of the popup user interface. To analyze actual network traffic, use your browser's built-in network monitor, or a dedicated packet sniffer.
+You can use the [testing utility](https://decentraleyes.org/test) to ensure that the extension is working as intended. Contextual information on local injections can be found inside of the popup user interface. To analyze actual network traffic, use your browser's built-in network monitor, or a dedicated packet sniffer.
 
 ##### Why doesn't it deliver resources from CDNs I block using a different add-on?
 
