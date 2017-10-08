@@ -6,7 +6,7 @@ You can use the [testing utility](https://decentraleyes.org/test) to ensure that
 
 Most content blockers do not block delivery networks by default, as doing so breaks pages. This extension works out of the box, unless it's asked to operate under strict blocking rules. Any policies set by other extensions are respected. As such, blocked resources will not be served locally.
 
-###### For uMatrix or uBlock Origin (non-Easy mode) users
+###### Instructions for uMatrix or uBlock Origin (non-Easy mode) users
 
 Open up the extension dashboard and navigate to the ```My rules``` page. Click ```Edit``` under the temporary rules section, and paste the list of rules below into the text area. Save the changes, and then click ```Commit``` to make them permanent. Any supported requests will now be delegated.
 
@@ -26,7 +26,7 @@ Open up the extension dashboard and navigate to the ```My rules``` page. Click `
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
 
-###### For users of other types of (strictly configured) content blockers
+###### Instructions for users of other types of (strictly configured) content blockers
 
 Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
 
