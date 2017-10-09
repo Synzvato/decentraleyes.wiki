@@ -23,6 +23,7 @@ Open up the extension dashboard and navigate to the ```My rules``` page. Click `
 * lib.sinaapp.com * noop
 * upcdn.b0.upaiyun.com * noop
 ```
+^ List update date:
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
 
