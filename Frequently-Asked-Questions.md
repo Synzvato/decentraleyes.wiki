@@ -23,13 +23,15 @@ Open up the extension dashboard and navigate to the ```My rules``` page. Click `
 * lib.sinaapp.com * noop
 * upcdn.b0.upaiyun.com * noop
 ```
-^ List update date:
+_The list of domains above was last changed on ```27-Nov-2015```._
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
 
 ###### For users of other (strictly configured) content blockers
 
 Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
+
+_The list of domains above was last changed on ```27-Nov-2015```._
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
 
