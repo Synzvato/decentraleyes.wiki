@@ -1,3 +1,9 @@
+### October 2017
+
+**Neowin**
+
+- [Decentraleyes 2.0 supports Firefox 57 and above](https://www.neowin.net/news/decentraleyes-20-supports-firefox-57-and-above)
+
 ### August 2017
 
 ***
