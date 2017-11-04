@@ -44,7 +44,7 @@
 
 **BestVPN Privacy News**
 
-[Decentraleyes Review – a Firefox privacy add-on](https://www.bestvpn.com/privacy-news/decentraleyes-review/)
+- [Decentraleyes Review – a Firefox privacy add-on](https://www.bestvpn.com/privacy-news/decentraleyes-review/)
 
 ### May 2016
 
