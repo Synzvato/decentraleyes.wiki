@@ -1,8 +1,18 @@
 ### October 2017
 
+***
+
 **Neowin**
 
 - [Decentraleyes 2.0 supports Firefox 57 and above](https://www.neowin.net/news/decentraleyes-20-supports-firefox-57-and-above)
+
+### September 2017
+
+***
+
+**c't Magazin (German / Deutsch)**
+
+- [Härter surfen - Browser und E-Mail gegen Angriffe absichern](https://www.heise.de/ct/ausgabe/2017-20-Browser-und-E-Mail-gegen-Angriffe-absichern-3827033.html)
 
 ### August 2017
 
@@ -11,6 +21,14 @@
 **gHacks Technology News**
 
 - [Firefox 57: Decentraleyes add-on is compatible now](https://www.ghacks.net/2017/08/29/firefox-57-decentraleyes-add-on-is-compatible-now/)
+
+### May 2017
+
+***
+
+**Privacyend**
+
+- [The 5 Best Browser Extensions to Protect Your Privacy](https://www.privacyend.com/best-browser-extensions-to-protect-your-privacy/)
 
 ### March 2017
 
