@@ -98,6 +98,10 @@
 
 - [Decentraleyes: Block CDN Tracking](https://collinmbarrett.com/decentraleyes-block-cdn-tracking)
 
+**ADSLZone (Spanish / Español)**
+
+- [Evita que te rastreen al navegar con Mozilla Firefox gracias a estas extensiones](https://www.adslzone.net/2016/02/03/evita-que-te-rastreen-al-navegar-con-mozilla-firefox-gracias-a-estas-extensiones/)
+
 **GIGAZINE (Japanese / 日本語)**
 
 - [CDNの共通ライブラリファイルをローカルに保存してセキュリティ＆閲覧速度を高めるFirefoxアドオン「Decentraleyes」](http://gigazine.net/news/20160202-decentraleyes)
