@@ -18,6 +18,10 @@
 
 ***
 
+**Make Tech Easier**
+
+- [The Ultimate Firefox Privacy & Security Guide](https://www.maketecheasier.com/ultimate-firefox-privacy-security-guide/)
+
 **gHacks Technology News**
 
 - [Firefox 57: Decentraleyes add-on is compatible now](https://www.ghacks.net/2017/08/29/firefox-57-decentraleyes-add-on-is-compatible-now/)
@@ -29,6 +33,10 @@
 **Privacyend**
 
 - [The 5 Best Browser Extensions to Protect Your Privacy](https://www.privacyend.com/best-browser-extensions-to-protect-your-privacy/)
+
+**LiquidVPN**
+
+- [How To Protect Your Online Privacy 2017 – Desktop Web Browsers](https://www.liquidvpn.com/online-privacy-desktop-web-browsers/)
 
 ### March 2017
 
@@ -45,6 +53,14 @@
 **BestVPN Privacy News**
 
 - [Decentraleyes Review – a Firefox privacy add-on](https://www.bestvpn.com/privacy-news/decentraleyes-review/)
+
+### September 2016
+
+***
+
+**Fundamental Software**
+
+- [Tool in the Spotlight: Decentraleyes](https://www.fundamental-software.net/2016/09/tool-in-the-spotlight-decentraleyes/)
 
 ### May 2016
 
