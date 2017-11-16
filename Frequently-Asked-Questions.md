@@ -25,7 +25,7 @@ Open up the extension dashboard and navigate to the ```My rules``` page. Click `
 ```
 _The list of domains above was last changed on ```27-Nov-2015```._
 
-> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
+> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve your strict CDN-blocking policies.
 
 ###### For users of other (strictly configured) content blockers
 
@@ -33,7 +33,7 @@ Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.mic
 
 _The list of domains above was last changed on ```27-Nov-2015```._
 
-> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve the strict CDN-blocking policies.
+> **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to preserve your strict CDN-blocking policies.
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
