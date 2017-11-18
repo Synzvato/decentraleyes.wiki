@@ -30,7 +30,7 @@
 
 - [Härter surfen - Browser und E-Mail gegen Angriffe absichern](https://www.heise.de/ct/ausgabe/2017-20-Browser-und-E-Mail-gegen-Angriffe-absichern-3827033.html)
 
-**TCN Tin tức Công nghệ (Vietnamese / Tiếng Việt)**
+**Trang Công Nghệ (Vietnamese / Tiếng Việt)**
 
 - [Hướng dẫn tối ưu bảo mật và riêng tư trên Firefox](https://trangcongnghe.com/thu-thuat/81403-huong-dan-toi-uu-bao-mat-v224-ri234ng-tu-tr234n-firefox.html)
 
