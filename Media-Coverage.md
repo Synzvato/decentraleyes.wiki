@@ -1,6 +1,18 @@
+### November 2017
+
+***
+
+**Leo Tindall**
+
+- [Locking Down Firefox](https://leotindall.com/tutorial/locking-down-firefox/)
+
 ### October 2017
 
 ***
+
+**Poorly Reported**
+
+- [6 Essential Firefox Security Add-ons for Normal People](https://www.poorlyreported.com/2017/10/essential-firefox-add-ons/)
 
 **Neowin**
 
