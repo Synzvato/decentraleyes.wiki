@@ -6,6 +6,10 @@
 
 - [Locking Down Firefox](https://leotindall.com/tutorial/locking-down-firefox/)
 
+**BestVPN Privacy News**
+
+- [The Complete Firefox Privacy and Security Guide](https://www.bestvpn.com/firefox-privacy-security-guide/)
+
 ### October 2017
 
 ***
