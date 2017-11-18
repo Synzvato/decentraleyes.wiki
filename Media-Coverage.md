@@ -22,6 +22,10 @@
 
 - [Decentraleyes 2.0 supports Firefox 57 and above](https://www.neowin.net/news/decentraleyes-20-supports-firefox-57-and-above)
 
+**Netzgrad (German / Deutsch)**
+
+- [Künstlername - Netzgrad Internet Podcast / Folge 16, Kapitel 3](https://netzgrad.org/ng016-kuenstlername/)
+
 ### September 2017
 
 ***
@@ -45,6 +49,14 @@
 **gHacks Technology News**
 
 - [Firefox 57: Decentraleyes add-on is compatible now](https://www.ghacks.net/2017/08/29/firefox-57-decentraleyes-add-on-is-compatible-now/)
+
+### July 2017
+
+***
+
+**YouTube - Sebastian Heinze**
+
+- [Essential Add-Ons for Chrome and Firefox](https://www.youtube.com/watch?v=6Jf1EWO5jOE)
 
 ### May 2017
 
