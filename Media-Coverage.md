@@ -50,6 +50,10 @@
 
 - [Firefox 57: Decentraleyes add-on is compatible now](https://www.ghacks.net/2017/08/29/firefox-57-decentraleyes-add-on-is-compatible-now/)
 
+**Jeroen Baert's Blog (Flemish Dutch / Vlaams-Nederlands)**
+
+- [User Tracking op Vlaamse krantenwebsites (2017)](http://www.forceflow.be/2017/08/02/tracking-be-2017/)
+
 ### July 2017
 
 ***
