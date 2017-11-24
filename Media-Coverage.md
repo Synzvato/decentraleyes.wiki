@@ -2,6 +2,10 @@
 
 ***
 
+**That One Guy**
+
+- [Top 5 Privacy Extentions for Google Chrome / Mozilla Firefox](https://thatoneguyy.wordpress.com/2017/11/22/top-5-privacy-extentions-for-google-chrome-mozilla-firefox/)
+
 **Leo Tindall**
 
 - [Locking Down Firefox](https://leotindall.com/tutorial/locking-down-firefox/)
