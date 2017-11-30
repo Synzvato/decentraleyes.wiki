@@ -8,7 +8,7 @@ Most content blockers do not block delivery networks by default, as doing so bre
 
 ###### For uMatrix and uBlock Origin (non-easy mode) users
 
-> **Note:** Easy mode is uBlock Origin's default mode. Unless you have manually switched to a more strict blocking mode (e.g. medium mode), you do not need to follow this guide.
+> **Note:** Easy mode is uBlock Origin's default mode. Unless you have manually applied a more strict [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode) (e.g. medium mode), you do not need to follow the steps below.
 
 Open up the extension dashboard and navigate to the ```My rules``` page. Click ```Edit``` under the temporary rules section, and paste the list of rules below into the text area. Save the changes, and then click ```Commit``` to make them permanent. Any supported requests will now be delegated.
 
