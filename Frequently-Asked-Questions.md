@@ -6,7 +6,9 @@ You can use the [testing utility](https://decentraleyes.org/test) to ensure that
 
 Most content blockers do not block delivery networks by default, as doing so breaks pages. This extension works out of the box, unless it's asked to operate under strict blocking rules. Any policies set by other extensions are respected. As such, blocked resources will not be served locally.
 
-###### For uMatrix and uBlock Origin (non-Easy mode) users
+###### For uMatrix and uBlock Origin (non-easy mode) users
+
+> **Note:** Easy mode is uBlock Origin's default mode. Unless you have manually switched to a more strict blocking mode (e.g. medium mode), you do not need to follow this guide.
 
 Open up the extension dashboard and navigate to the ```My rules``` page. Click ```Edit``` under the temporary rules section, and paste the list of rules below into the text area. Save the changes, and then click ```Commit``` to make them permanent. Any supported requests will now be delegated.
 
