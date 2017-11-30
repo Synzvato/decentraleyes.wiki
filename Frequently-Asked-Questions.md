@@ -36,7 +36,7 @@ Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.mic
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to reinstate your strict CDN-blocking policies.
 
-_The domain enumeration above was last changed on ```27-Nov-2015```._
+_The hostname enumeration above was last changed on ```27-Nov-2015```._
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
