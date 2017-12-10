@@ -66,6 +66,14 @@
 
 - [Essential Add-Ons for Chrome and Firefox](https://www.youtube.com/watch?v=6Jf1EWO5jOE)
 
+### June 2017
+
+***
+
+**Yale Privacy Lab**
+
+- [Citizen FOSS: Snowden's toolkit — for the Rest of Us.](https://github.com/seandiggity/citizen-foss/raw/master/presentation.pdf)
+
 ### May 2017
 
 ***
