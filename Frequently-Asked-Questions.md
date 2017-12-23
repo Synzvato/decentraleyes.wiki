@@ -30,7 +30,7 @@ Open up the extension dashboard, and navigate to the ```My rules``` tab. Revert 
 
 _The list of dynamic filtering rules above was last changed on ```27-Nov-2015```._
 
-###### For users of other (strictly configured) content blockers
+###### For users of other strictly configured content blockers
 
 Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
 
