@@ -8,7 +8,7 @@ Most content blockers do not block delivery networks by default, as doing so bre
 
 ###### For uMatrix and uBlock Origin (non-easy mode) users
 
-> **Note:** Easy mode is uBlock Origin's default mode. Unless you have manually applied a more strict [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode) (e.g. medium mode), you do <u>not</u> need to follow the steps below.
+> **Note:** Easy mode is uBlock Origin's default mode. Unless you've manually applied a more strict [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode) (e.g. medium), you do <u>not</u> need to follow the steps below. By proceeding, you accept that you'll need to manually un-break pages. In doubt? Ignore this guide.
 
 Open up the extension dashboard, and navigate to the ```My rules``` tab. Revert any unwanted non-permanent changes, click ```Edit``` under the temporary rules section, and paste the list of rules below into the text area. Save and commit your changes. Supported requests will now be delegated.
 
@@ -31,6 +31,8 @@ Open up the extension dashboard, and navigate to the ```My rules``` tab. Revert 
 _The list of dynamic filtering rules above was last changed on ```27-Nov-2015```._
 
 ###### For users of other strictly configured content blockers
+
+> **Note:** You should <u>not</u> follow the steps below, unless you block CDN requests. By proceeding, you accept that you'll need to manually un-break pages. In doubt? Ignore this guide.
 
 Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
 
