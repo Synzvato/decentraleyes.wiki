@@ -1,3 +1,11 @@
+### January 2018
+
+***
+
+**CK’s Technology News**
+
+- [Decentraleyes addon loads CDN resources locally](https://chefkochblog.wordpress.com/2018/01/20/decentraleyes-addon-loads-cdn-resources-locally/)
+
 ### November 2017
 
 ***
