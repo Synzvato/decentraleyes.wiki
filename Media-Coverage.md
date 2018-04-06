@@ -1,3 +1,11 @@
+### April 2018
+
+***
+
+**Kuketz IT-Security Blog (German / Deutsch)**
+
+- [Firefox: Decentraleyes – Firefox-Kompendium Teil3](https://www.kuketz-blog.de/firefox-decentraleyes-firefox-kompendium-teil3/)
+
 ### January 2018
 
 ***
