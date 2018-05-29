@@ -36,7 +36,7 @@ _The list of dynamic filtering rules above was last changed on ```29-May-2018```
 
 > **Note:** You should <u>not</u> follow the steps below, unless you block CDN requests. By proceeding, you accept that you'll need to manually un-break pages. In doubt? Ignore this guide.
 
-Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, ```upcdn.b0.upaiyun.com```, ```sdn.geekzu.org```, and ```ajax.proxy.ustclug.org``` to the whitelist(s) of the strictly configured blocker(s).
+Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, ```upcdn.b0.upaiyun.com```, ```sdn.geekzu.org```, and ```ajax.proxy.ustclug.org``` to the whitelists of any strictly configured blockers.
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to reinstate your strict CDN-blocking policies.
 
