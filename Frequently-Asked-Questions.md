@@ -24,21 +24,23 @@ Open up the extension dashboard, and navigate to the ```My rules``` tab. Revert 
 * libs.baidu.com * noop
 * lib.sinaapp.com * noop
 * upcdn.b0.upaiyun.com * noop
+* sdn.geekzu.org * noop
+* ajax.proxy.ustclug.org * noop
 ```
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to reinstate your strict CDN-blocking policies.
 
-_The list of dynamic filtering rules above was last changed on ```27-Nov-2015```._
+_The list of dynamic filtering rules above was last changed on ```29-May-2018```._
 
 ###### For users of other strictly configured content blockers
 
 > **Note:** You should <u>not</u> follow the steps below, unless you block CDN requests. By proceeding, you accept that you'll need to manually un-break pages. In doubt? Ignore this guide.
 
-Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, and ```upcdn.b0.upaiyun.com``` to your whitelist.
+Add the domains ```ajax.googleapis.com```, ```ajax.aspnetcdn.com```, ```ajax.microsoft.com```, ```cdnjs.cloudflare.com```, ```code.jquery.com```, ```cdn.jsdelivr.net```, ```yandex.st```, ```yastatic.net```, ```libs.baidu.com```, ```lib.sinaapp.com```, ```upcdn.b0.upaiyun.com```, ```sdn.geekzu.org```, and ```ajax.proxy.ustclug.org``` to the whitelist(s) of the strictly configured blocker(s).
 
 > **Important:** Enable the *block requests for missing resources* setting inside the Decentraleyes extension ```Options``` screen, in order to reinstate your strict CDN-blocking policies.
 
-_The hostname enumeration above was last changed on ```27-Nov-2015```._
+_The hostname enumeration above was last changed on ```29-May-2018```._
 
 ##### Can CDNs track me even though they do not place tracking cookies?
 
