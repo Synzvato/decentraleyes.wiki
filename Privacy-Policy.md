@@ -1,3 +1,3 @@
-Privacy is a universal right.
+This page has been moved to:
 
-Decentraleyes does not collect any data of any kind.
+https://git.synz.io/Synzvato/decentraleyes/wikis/Privacy-Policy
