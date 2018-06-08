@@ -1,4 +1,3 @@
-- [Frequently Asked Questions](https://github.com/Synzvato/decentraleyes/wiki/Frequently-Asked-Questions)
-- [Media Coverage](https://github.com/Synzvato/decentraleyes/wiki/Media-Coverage)
-- [Privacy Policy](https://github.com/Synzvato/decentraleyes/wiki/Privacy-Policy)
-- [Simple Introduction](https://github.com/Synzvato/decentraleyes/wiki/Simple-Introduction)
+This page has been moved to:
+
+https://git.synz.io/Synzvato/decentraleyes/wikis/Home
